@@ -1,3 +1,9 @@
+> 📄 **Code & supporting material for the peer-reviewed article:**
+> *Adrenocortical Carcinoma Steroid Profiles: In Silico Pan-Cancer Analysis of TCGA Data Uncovers Immunotherapy Targets for Potential Improved Outcomes* — **Frontiers in Endocrinology**, 2021.
+> DOI: [10.3389/fendo.2021.672319](https://doi.org/10.3389/fendo.2021.672319)
+>
+> Author: João C. D. Muzzi · [jmuzzi.quantumds.tech](https://jmuzzi.quantumds.tech) · [ORCID 0000-0002-6994-5577](https://orcid.org/0000-0002-6994-5577)
+
 Supporting Material for Muzzi2021
 ================
 João C. D. Muzzi, Juliana F. de Moura, Mauro A. A. Castro, Jessica M. Magno, Milena A. Cardoso, Bonald C. Figueiredo. <br>
